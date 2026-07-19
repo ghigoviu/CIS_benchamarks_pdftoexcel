@@ -3,7 +3,6 @@ import re
 from bs4 import BeautifulSoup
 import os
 
-
 def convertir_pdf_a_html(ruta_pdf, ruta_html):
     # 1. Abrir el documento PDF
     doc = fitz.open(ruta_pdf)
@@ -43,7 +42,6 @@ def convertir_pdf_a_html(ruta_pdf, ruta_html):
 
     doc.close()
     print(f"Conversión completada: {ruta_html}")
-
 
 def obtener_estructura_y_hoja(elemento):
     """
@@ -117,6 +115,7 @@ def limpiar_archivo_html_pdf(ruta_entrada, ruta_salida):
                     texto_interno = span.get_text()
                     if patron_pagina.match(texto_interno):
                         p.decompose()  # Remueve por completo la etiqueta del árbol HTML
+
 
     # Obtenemos la lista fresca de etiquetas <p> después de limpiar estilos y numeraciones
     p_tags = soup.find_all('p')

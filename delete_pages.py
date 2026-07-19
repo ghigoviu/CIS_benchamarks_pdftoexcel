@@ -6,7 +6,7 @@ def delete_pages(input_file, output_file, start=0, end=40):
 
     # Passing the variable as an argument
     file_handle.delete_pages(start, end)
-    #file_handle.delete_pages(start2, end2)
+    file_handle.delete_pages(1339, 1422)
 
     # Saving the file
     file_handle.save(output_file)
